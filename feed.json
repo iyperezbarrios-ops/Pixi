@@ -1,0 +1,28 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Pixi",
+    "description": "",
+    "home_page_url": "https://iyperezbarrios-ops.github.io/Pixi",
+    "feed_url": "https://iyperezbarrios-ops.github.io/Pixi/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Ixel"
+    },
+    "items": [
+        {
+            "id": "https://iyperezbarrios-ops.github.io/Pixi/mi-composicion-visual.html",
+            "url": "https://iyperezbarrios-ops.github.io/Pixi/mi-composicion-visual.html",
+            "title": "Mi composición visual - Inkscape",
+            "summary": "Esta composicion visual está inspirada por los bosques que es uno de mis paisajes favoritos.",
+            "content_html": "<p>Esta composicion visual está inspirada por los bosques que es uno de mis paisajes favoritos.</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/inkscape-2.png\" alt=\"\" width=\"794\" height=\"1123\" sizes=\"(max-width: 1920px) 100vw, 1920px\" srcset=\"https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-xs.png 640w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-sm.png 768w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-md.png 1024w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-lg.png 1366w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-xl.png 1600w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-2xl.png 1920w\"></figure>",
+            "image": "https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/inkscape.png",
+            "author": {
+                "name": "Ixel"
+            },
+            "tags": [
+            ],
+            "date_published": "2025-08-31T16:09:36-05:00",
+            "date_modified": "2025-09-01T18:23:41-05:00"
+        }
+    ]
+}

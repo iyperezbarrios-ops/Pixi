@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://iyperezbarrios-ops.github.io/Pixi/sitemap.xml

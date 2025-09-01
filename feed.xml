@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Pixi</title>
+    <link href="https://iyperezbarrios-ops.github.io/Pixi/feed.xml" rel="self" />
+    <link href="https://iyperezbarrios-ops.github.io/Pixi" />
+    <updated>2025-09-01T18:23:41-05:00</updated>
+    <author>
+        <name>Ixel</name>
+    </author>
+    <id>https://iyperezbarrios-ops.github.io/Pixi</id>
+
+    <entry>
+        <title>Mi composición visual - Inkscape</title>
+        <author>
+            <name>Ixel</name>
+        </author>
+        <link href="https://iyperezbarrios-ops.github.io/Pixi/mi-composicion-visual.html"/>
+        <id>https://iyperezbarrios-ops.github.io/Pixi/mi-composicion-visual.html</id>
+        <media:content url="https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/inkscape.png" medium="image" />
+
+        <updated>2025-08-31T16:09:36-05:00</updated>
+            <summary>
+                <![CDATA[
+                        <img src="https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/inkscape.png" alt="" />
+                    Esta composicion visual está inspirada por los bosques que es uno de mis paisajes favoritos.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/inkscape.png" class="type:primaryImage" alt="" /></p>
+                <p>Esta composicion visual está inspirada por los bosques que es uno de mis paisajes favoritos.</p>
+<figure class="post__image"><img loading="lazy"  src="https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/inkscape-2.png" alt="" width="794" height="1123" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-xs.png 640w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-sm.png 768w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-md.png 1024w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-lg.png 1366w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-xl.png 1600w ,https://iyperezbarrios-ops.github.io/Pixi/media/posts/2/responsive/inkscape-2-2xl.png 1920w"></figure>
+            ]]>
+        </content>
+    </entry>
+</feed>
