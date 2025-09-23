@@ -10,6 +10,21 @@
     },
     "items": [
         {
+            "id": "https://iyperezbarrios-ops.github.io/Pixi/composicion-sonora.html",
+            "url": "https://iyperezbarrios-ops.github.io/Pixi/composicion-sonora.html",
+            "title": "Composición sonora",
+            "summary": "Hola! esta composición parte de la canción Golden Brown - The Stranglers, la cual es mi canción favorita ya que me hace sentir como en un mundo de fantasia, es por esto que con la herramienta \"Audacity\" utilicé efectos y modifiqué los tonos de la&hellip;",
+            "content_html": "<p>Hola! esta composición parte de la canción Golden Brown - The Stranglers, la cual es mi canción favorita ya que me hace sentir como en un mundo de fantasia, es por esto que con la herramienta \"Audacity\" utilicé efectos y modifiqué los tonos de la canción para hacerla sonar como si estuviera dentro de un castillo o catedral, agregandole más fantasía.</p>\n<p><a href=\"https://drive.google.com/file/d/15TD52DJ7lvF8TzGJ1ZcpmdutZOHQu-tD/view?usp=drive_link\">https://drive.google.com/file/d/15TD52DJ7lvF8TzGJ1ZcpmdutZOHQu-tD/view?usp=drive_link</a></p>\n<p><img loading=\"lazy\" src=\"https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/Golden_Brown_cover_art.jpg/250px-Golden_Brown_cover_art.jpg\" alt=\"Golden Brown - Wikipedia\" data-is-external-image=\"true\"></p>\n<div class=\"gallery-wrapper\"><div class=\"gallery\"  data-is-empty=\"true\" data-translation=\"Add images\"> </div></div>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"undefined\" alt=\"\" data-is-external-image=\"true\"></figure>",
+            "image": "https://iyperezbarrios-ops.github.io/Pixi/media/posts/3/Golden_Brown_cover_art.jpg",
+            "author": {
+                "name": "Ixel"
+            },
+            "tags": [
+            ],
+            "date_published": "2025-09-22T20:45:47-05:00",
+            "date_modified": "2025-09-22T20:45:47-05:00"
+        },
+        {
             "id": "https://iyperezbarrios-ops.github.io/Pixi/mi-composicion-visual.html",
             "url": "https://iyperezbarrios-ops.github.io/Pixi/mi-composicion-visual.html",
             "title": "Mi composición visual - Inkscape",

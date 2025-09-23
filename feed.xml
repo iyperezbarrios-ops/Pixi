@@ -3,12 +3,39 @@
     <title>Pixi</title>
     <link href="https://iyperezbarrios-ops.github.io/Pixi/feed.xml" rel="self" />
     <link href="https://iyperezbarrios-ops.github.io/Pixi" />
-    <updated>2025-09-01T18:23:41-05:00</updated>
+    <updated>2025-09-22T20:45:47-05:00</updated>
     <author>
         <name>Ixel</name>
     </author>
     <id>https://iyperezbarrios-ops.github.io/Pixi</id>
 
+    <entry>
+        <title>Composición sonora</title>
+        <author>
+            <name>Ixel</name>
+        </author>
+        <link href="https://iyperezbarrios-ops.github.io/Pixi/composicion-sonora.html"/>
+        <id>https://iyperezbarrios-ops.github.io/Pixi/composicion-sonora.html</id>
+        <media:content url="https://iyperezbarrios-ops.github.io/Pixi/media/posts/3/Golden_Brown_cover_art.jpg" medium="image" />
+
+        <updated>2025-09-22T20:45:47-05:00</updated>
+            <summary>
+                <![CDATA[
+                        <img src="https://iyperezbarrios-ops.github.io/Pixi/media/posts/3/Golden_Brown_cover_art.jpg" alt="" />
+                    Hola! esta composición parte de la canción Golden Brown - The Stranglers, la cual es mi canción favorita ya que me hace sentir como en un mundo de fantasia, es por esto que con la herramienta "Audacity" utilicé efectos y modifiqué los tonos de la&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://iyperezbarrios-ops.github.io/Pixi/media/posts/3/Golden_Brown_cover_art.jpg" class="type:primaryImage" alt="" /></p>
+                <p>Hola! esta composición parte de la canción Golden Brown - The Stranglers, la cual es mi canción favorita ya que me hace sentir como en un mundo de fantasia, es por esto que con la herramienta "Audacity" utilicé efectos y modifiqué los tonos de la canción para hacerla sonar como si estuviera dentro de un castillo o catedral, agregandole más fantasía.</p>
+<p><a href="https://drive.google.com/file/d/15TD52DJ7lvF8TzGJ1ZcpmdutZOHQu-tD/view?usp=drive_link">https://drive.google.com/file/d/15TD52DJ7lvF8TzGJ1ZcpmdutZOHQu-tD/view?usp=drive_link</a></p>
+<p><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/Golden_Brown_cover_art.jpg/250px-Golden_Brown_cover_art.jpg" alt="Golden Brown - Wikipedia" data-is-external-image="true"></p>
+<div class="gallery-wrapper"><div class="gallery"  data-is-empty="true" data-translation="Add images"> </div></div>
+<figure class="post__image"><img loading="lazy"  src="undefined" alt="" data-is-external-image="true"></figure>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Mi composición visual - Inkscape</title>
         <author>
